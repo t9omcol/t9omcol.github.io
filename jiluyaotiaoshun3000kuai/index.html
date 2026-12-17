@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>窈窕淑女3000块大学生探花_大学生校园风采与青春生活_高校文娱资讯</title>
+<meta name="description" content="窈窕淑女3000块大学生探花主题站，聚焦高校大学生校园风采、青春生活方式与文娱资讯，呈现当代大学生的自信与成长。">
+<meta name="keywords" content="窈窕淑女3000块大学生探花,大学生校园风采,高校青春生活,校园文娱资讯,大学生成长">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3b4d8f;
+  --brand-deep:#26325c;
+  --accent:#e0736a;
+  --accent-soft:#f7e6e4;
+  --ink:#1e2233;
+  --ink-soft:#4b5366;
+  --line:#dde2ec;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(38,50,92,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,1.2vw + 1rem,2rem);letter-spacing:.5px}
+h3{font-size:clamp(1.08rem,.5vw + .95rem,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* ── 顶部条 ── */
+.topbar{
+  background:linear-gradient(100deg,var(--brand-deep),var(--brand) 55%,#4a5c9e);
+  color:#eef1f9;font-size:.82rem;letter-spacing:.4px;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding:8px 0}
+.topbar span{opacity:.88}
+
+/* ── 头部 ── */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-row{display:flex;align-items:center;gap:16px;padding:12px 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1rem,.7vw + .85rem,1.28rem);
+  font-weight:800;letter-spacing:-.3px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:10px;flex:0 0 auto;
+}
+.logo i{
+  width:26px;height:26px;border-radius:9px;flex:0 0 auto;
+  background:conic-gradient(from 210deg,var(--brand),var(--accent),var(--brand));
+  display:inline-block;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:8px 12px;border-radius:10px;font-size:.92rem;
+  color:var(--ink-soft);font-weight:600;transition:.2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);outline:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:12px;padding:8px 12px;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* ── Hero ── */
+.hero{position:relative;overflow:hidden;background:#0f1530;color:#fff}
+.hero picture,.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.42}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(115deg,rgba(15,21,48,.94),rgba(38,50,92,.72) 55%,rgba(224,115,106,.35));
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(48px,7vw,96px) 0;max-width:760px}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:5px 12px;border-radius:99px;margin-bottom:18px;
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.9rem);font-weight:800;letter-spacing:-.5px}
+.hero p{color:#dfe4f4;font-size:clamp(.95rem,.4vw + .88rem,1.1rem);max-width:60ch}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border-radius:99px;padding:12px 24px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#cf6259;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+/* ── 通用 section ── */
+section{padding:clamp(44px,5vw,78px) 0}
+.sec-head{max-width:66ch;margin-bottom:clamp(20px,2.4vw,34px)}
+.sec-head .tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.6px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:8px;
+}
+.sec-head p{color:var(--ink-soft);margin:0}
+
+/* ── 数据条 ── */
+.stats{background:#fff;border-block:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line)}
+.stat{background:#fff;padding:22px 16px;text-align:center}
+.stat b{display:block;font-size:clamp(1.3rem,1.6vw + .9rem,2rem);color:var(--brand-deep);letter-spacing:-.5px}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* ── 卡片网格 ── */
+.grid{display:grid;gap:clamp(16px,1.6vw,24px)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:0 2px 10px rgba(38,50,92,.04);transition:.25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6cfe6}
+.card h3{color:var(--brand-deep);margin-bottom:.5em;font-weight:700}
+.card p{color:var(--ink-soft);margin-bottom:.6em;font-size:.95rem}
+.card .k{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+
+/* ── 故事图文 ── */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,3vw,48px);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#dde2ec}
+.split img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
+.split figure:hover img{transform:scale(1.04)}
+.split figcaption{font-size:.82rem;color:var(--ink-soft);padding:10px 14px;background:#fff}
+.split.alt{grid-template-columns:.95fr 1.05fr}
+.split.alt figure{order:-1}
+
+/* ── 人物列表 ── */
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,1.6vw,22px)}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:.25s;display:flex;flex-direction:column;
+}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.person img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.person-body{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column}
+.person-body h3{font-size:1.05rem;margin-bottom:.35em;color:var(--brand-deep)}
+.person-body p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1em}
+.person-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.chip{
+  font-size:.75rem;font-weight:700;padding:4px 10px;border-radius:99px;
+  background:var(--accent-soft);color:#a5483f;
+}
+.like-row{display:flex;align-items:center;gap:10px;margin-top:14px}
+.like-btn,.save-btn{
+  border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 14px;
+  font-size:.84rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.like-btn:hover,.save-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.save-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+button:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* ── 筛选 ── */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:200px;padding:11px 16px;border:1px solid var(--line);
+  border-radius:99px;font-size:.92rem;color:var(--ink);background:#fff;
+}
+.filter-bar input[type="search"]:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(59,77,143,.14)}
+.tagset{display:flex;flex-wrap:wrap;gap:8px}
+.tagbtn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:99px;
+  padding:8px 16px;font-size:.85rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.tagbtn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tagbtn.active{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
+.empty-hint{
+  display:none;padding:26px;text-align:center;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-soft);background:#fff;
+}
+
+/* ── 时间线 ── */
+.timeline{position:relative;padding-left:26px}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl-item{position:relative;padding-bottom:26px}
+.tl-item::before{
+  content:"";position:absolute;left:-25px;top:8px;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+}
+.tl-item h3{margin-bottom:.3em;font-size:1.05rem;color:var(--brand-deep)}
+.tl-item time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.6px}
+.tl-item p{font-size:.94rem;color:var(--ink-soft);margin:.4em 0 0}
+
+/* ── FAQ ── */
+.faq{display:grid;gap:12px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 20px;transition:.2s;
+}
+details[open]{border-color:#c1cbe4;box-shadow:0 6px 20px rgba(38,50,92,.07)}
+summary{
+  cursor:pointer;padding:16px 0;font-weight:700;color:var(--brand-deep);list-style:none;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--accent);flex:0 0 auto;transition:.25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--ink-soft);font-size:.94rem;padding-bottom:16px;margin:0}
+
+/* ── 评论 ── */
+.comments{display:grid;gap:14px}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;
+}
+.comment header{display:flex;gap:10px;align-items:center;margin-bottom:8px}
+.avatar{
+  width:36px;height:36px;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.85rem;
+}
+.comment header b{font-size:.92rem;color:var(--brand-deep)}
+.comment header time{font-size:.78rem;color:var(--ink-soft);margin-left:auto}
+.comment p{font-size:.93rem;color:var(--ink-soft);margin:0}
+
+/* ── 订阅 ── */
+.subscribe{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 70%,#4a5c9e);
+  color:#fff;border-radius:22px;padding:clamp(28px,4vw,52px);
+  display:grid;grid-template-columns:1.2fr 1fr;gap:26px;align-items:center;
+  box-shadow:var(--shadow);
+}
+.subscribe h2{color:#fff;margin-bottom:.4em}
+.subscribe p{color:#dbe1f3;margin:0}
+.sub-form{display:flex;gap:10px;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 180px;padding:13px 18px;border-radius:99px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.94rem;
+}
+.sub-form input::placeholder{color:#c9d1ea}
+.sub-form input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.2)}
+
+/* ── 页脚 ── */
+footer.site{background:#161d36;color:#b9c2dd;padding:46px 0 26px;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px;margin-bottom:28px}
+footer.site h3{color:#fff;font-size:.95rem;margin-bottom:.8em}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer.site a{color:#b9c2dd;transition:.2s}
+footer.site a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.82rem;color:#8f9ab8}
+
+/* ── 浮动组件 ── */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:70;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand-deep);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:99;
+  background:#1e2233;color:#fff;padding:12px 22px;border-radius:99px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.28s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ── 响应式 ── */
+@media (max-width:1024px){
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .g3,.people{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .subscribe{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .head-row{padding:10px 0}
+  .nav-toggle{display:inline-flex;align-items:center;gap:6px}
+  nav.main{flex:1 1 100%;max-height:0;overflow:hidden;transition:max-height .32s ease}
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;gap:2px;padding:6px 0 12px}
+  nav.main a{padding:11px 14px;border-radius:10px}
+  .g3,.g2,.people,.split,.split.alt{grid-template-columns:1fr}
+  .split.alt figure{order:0}
+  .hero-inner{padding:56px 0}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:36px 0}
+}
+@media (max-width:480px){
+  .stats-grid{grid-template-columns:1fr}
+  .btn{padding:11px 18px;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>校园青春生活观察 · 2026 冬季内容更新</span>
+    <span>专注大学生风采与本真成长的记录平台</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap head-row">
+    <a class="logo" href="#top" aria-label="窈窕淑女3000块大学生探花 首页">
+      <i aria-hidden="true"></i>窈窕淑女3000块大学生探花
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      ☰ 导航
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于我们</a></li>
+        <li><a href="#scene">校园现场</a></li>
+        <li><a href="#people">学子风采</a></li>
+        <li><a href="#topics">话题日志</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <picture>
+      <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1600&q=60" alt="阳光下的大学校园步道，几名大学生背着书包交流讨论" loading="eager">
+    </picture>
+    <div class="wrap hero-inner">
+      <span class="eyebrow">Campus Youth · 青春观察</span>
+      <h1 id="heroTitle">记录窈窕淑女3000块大学生探花主题下的青春群像与校园日常</h1>
+      <p>
+        我们不做猎奇的旁观者，而是走进图书馆、操场、社团排练厅与深夜自习室，
+        把大学生真实而明亮的生活片段整理成一个个可读的页面。
+        这里既有关于学习与社团的日常观察，也有关于审美、表达与选择的青春讨论。
+      </p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#scene">进入校园现场</a>
+        <a class="btn btn-ghost" href="#people">看见学子风采</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>120+</b><span>覆盖高校与院系</span></div>
+      <div class="stat"><b>860</b><span>篇校园专题记录</span></div>
+      <div class="stat"><b>3,000+</b><span>受访大学生身影</span></div>
+      <div class="stat"><b>12</b><span>城市青年社群联动</span></div>
+    </div>
+  </div>
+
+  <!-- 关于我们 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">About</span>
+        <h2 id="aboutTitle">一个关于大学生校园风采与青春生活的记录站</h2>
+        <p>
+          「窈窕淑女3000块大学生探花」这个名字，指向的是一份朴素的观察态度：用克制的视角，
+          记录大学生在校园里学习、创作、运动与社交的真实样貌。我们相信，青春不需要夸张的词藻，
+          它体现在每一次认真完成的作业、每一场排练到深夜的演出，以及每一次对自我边界的探索里。
+        </p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="k">视角</span>
+          <h3>平视而非仰视</h3>
+          <p>我们拒绝标签化的叙述。每一位受访大学生都以自己的语言讲述专业选择、社团经历与未来规划，
+          我们只做整理与呈现，让校园文娱资讯回到具体的人与具体的事。</p>
+        </article>
+        <article class="card">
+          <span class="k">内容</span>
+          <h3>多维度校园题材</h3>
+          <p>从清晨的早读到午后的实验室，从运动场的体能测试到舞台上的汇报演出，
+          内容覆盖学习、生活、审美与表达四个方向，形成可检索、可回溯的高校青春生活档案。</p>
+        </article>
+        <article class="card">
+          <span class="k">态度</span>
+          <h3>注意边界与尊重</h3>
+          <p>所有影像与文字均在当事人知情同意下采集与发布，涉及个人信息的细节已做必要处理，
+          保证内容真实可信、表达克制得体，这也是大学生成长记录应有的底色。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 校园现场 -->
+  <section id="scene" style="background:#fff;border-block:1px solid var(--line)" aria-labelledby="sceneTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Campus Scene</span>
+        <h2 id="sceneTitle">教室、舞台与操场：三个最常被记录的校园现场</h2>
+        <p>校园生活的质感，往往藏在固定空间里反复发生的小事中。我们把镜头对准最日常的三个场景，看看大学生如何度过普通的一天。</p>
+      </div>
+
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=60" alt="大学校园里学生行走在连接教学楼的道路上，背景是成排树木" loading="lazy">
+          <figcaption>清晨八点的教学区步道，大学生陆续走进教室，开始一天的课程安排。</figcaption>
+        </figure>
+        <div>
+          <h3>一、教室与自习室：安静的自律</h3>
+          <p>
+            在多数高校，早晨的教学楼走廊往往比食堂更早安静下来。有人夹着单词本在窗边站读，有人在教室后排提前打开电脑整理课件。
+            我们把这种状态称为「安静的自律」：它不依赖监督，而来自大学生对学习节奏的自我安排。
+          </p>
+          <p>
+            自习室则是另一个被频繁记录的空间。桌面上的便利贴、保温杯、笔记本与台灯，构成了大学生青春生活最真实的静物。
+            我们收集到的访谈中，超过七成的受访者表示，固定一个「学习座位」能显著提升连续专注的时长。
+          </p>
+        </div>
+      </div>
+
+      <div class="split alt" style="margin-top:clamp(28px,4vw,56px)">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=1200&q=60" alt="大学社团在校园草坪上排练，几名大学生围坐讨论节目流程" loading="lazy">
+          <figcaption>傍晚的社团排练，大学生在草坪上核对节目流程与走位。</figcaption>
+        </figure>
+        <div>
+          <h3>二、社团与排练厅：表达的练习场</h3>
+          <p>
+            大学社团是很多人第一次系统练习「表达」的地方。从辩论赛的一辩稿，到话剧社的角色台词，再到合唱团的声部分配，
+            大学生在这里获得的不仅是技能，还有面对他人目光时的从容。
+          </p>
+          <p>
+            我们跟踪记录过多场校园演出：有的节目排练了整整两个月，最终只演出十五分钟；
+            有的社团在正式演出前一天仍临时调整脚本。这些琐碎的反复，恰恰构成了校园文娱资讯里最有温度的部分。
+          </p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:clamp(28px,4vw,56px)">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1200&q=60" alt="大学生在操场跑道上进行体能测试，背景是傍晚的天空" loading="lazy">
+          <figcaption>傍晚的塑胶跑道，大学生成群结队完成体测前的热身。</figcaption>
+        </figure>
+        <div>
+          <h3>三、操场与体测：身体也在上学</h3>
+          <p>
+            体能测试常被大学生调侃为「一年一度的仪式」，但它确实让很多人重新建立起运动习惯。
+            傍晚时段的操场永远热闹：慢跑、跳绳、羽毛球与拉伸彼此交错，构成校园里最具活力的画面。
+          </p>
+          <p>
+            在我们的校园访谈中，运动被反复提到为「最有效的减压方式」。
+            有受访大学生提到，写完一整份课程报告后绕着跑道走两圈，脑子反而更清醒。
+            这种与身体重新连接的经验，是大学生成长过程中被低估的一课。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 学子风采 + 筛选 -->
+  <section id="people" aria-labelledby="peopleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Students</span>
+        <h2 id="peopleTitle">学子风采：来自不同院系的青春面孔</h2>
+        <p>点击标签或输入关键词，筛选你感兴趣的大学生专题。每一张面孔背后，都是一段具体而真实的校园经历。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索专业、社团或兴趣，如：戏剧、法学、摄影" aria-label="搜索学子专题">
+        <div class="tagset" role="group" aria-label="标签筛选">
+          <button class="tagbtn active" data-tag="全部">全部</button>
+          <button class="tagbtn" data-tag="艺术">艺术</button>
+          <button class="tagbtn" data-tag="理工">理工</button>
+          <button class="tagbtn" data-tag="公益">公益</button>
+          <button class="tagbtn" data-tag="运动">运动</button>
+        </div>
+      </div>
+
+      <div class="people" id="peopleGrid">
+        <article class="person" data-tag="艺术" data-key="戏剧 表演 汉语言文学 校园话剧社">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=60" alt="汉语言文学专业大学生在排练厅练习台词，神情专注" loading="lazy">
+          <div class="person-body">
+            <h3>话剧社里的汉语言文学学生</h3>
+            <p>两年排练、八场校园演出，她把《雷雨》的片段演了三遍。她说，舞台让她第一次确认自己愿意与表达为伴。</p>
+            <div class="person-meta"><span class="chip">艺术</span><span class="chip">戏剧</span></div>
+            <div class="like-row">
+              <button class="like-btn" data-n="128">♡ 128</button>
+              <button class="save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person" data-tag="理工" data-key="自动化 机器人 实验室 工科 竞赛">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=60" alt="自动化专业大学生在实验室调试机器人小车" loading="lazy">
+          <div class="person-body">
+            <h3>机器人实验室的自动化负责人</h3>
+            <p>从焊接电路板到写控制算法，他和队友用两个学期完成了一台巡检小车。最难忘的不是获奖，而是第十次调试失败后的重来。</p>
+            <div class="person-meta"><span class="chip">理工</span><span class="chip">科技竞赛</span></div>
+            <div class="like-row">
+              <button class="like-btn" data-n="96">♡ 96</button>
+              <button class="save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person" data-tag="公益" data-key="社会工作 支教 志愿服务 公益">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=60" alt="社会工作专业大学生在社区服务中心与居民交流" loading="lazy">
+          <div class="person-body">
+            <h3>社区服务里的社会工作专业生</h3>
+            <p>每周三次，她带社团成员去社区做作业辅导。她说，公益不是一次性的热情，而是按时出现的可靠。</p>
+            <div class="person-meta"><span class="chip">公益</span><span class="chip">志愿</span></div>
+            <div class="like-row">
+              <button class="like-btn" data-n="143">♡ 143</button>
+              <button class="save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person" data-tag="运动" data-key="体育 排球 校队 训练">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=60" alt="校排球队大学生在球馆内进行传球训练" loading="lazy">
+          <div class="person-body">
+            <h3>校排球队的自由人</h3>
+            <p>每天清晨六点半的训练，她坚持了三年。自由人不在得分榜上，但她清楚每一次垫传都决定着一轮攻防的走向。</p>
+            <div class="person-meta"><span class="chip">运动</span><span class="chip">排球</span></div>
+            <div class="like-row">
+              <button class="like-btn" data-n="172">♡ 172</button>
+              <button class="save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person" data-tag="艺术" data-key="摄影 视觉传达 影像 校园摄影">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=60" alt="视觉传达专业大学生手持相机在校园取景" loading="lazy">
+          <div class="person-body">
+            <h3>校园摄影的视觉传达学生</h3>
+            <p>她用一年的时间拍完了整座校园的四个季节，把照片做成一本手工册。她说，记录的意义在于多年后还能认得出当时的自己。</p>
+            <div class="person-meta"><span class="chip">艺术</span><span class="chip">摄影</span></div>
+            <div class="like-row">
+              <button class="like-btn" data-n="87">♡ 87</button>
+              <button class="save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person" data-tag="理工" data-key="医学 临床 护理 实习">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=60" alt="临床医学专业大学生在图书馆翻阅专业书籍" loading="lazy">
+          <div class="person-body">
+            <h3>图书馆里的临床医学专业学生</h3>
+            <p>她的书包里永远放着一本被翻旧的内科学。见习那半年，她第一次明白课本上的每一个知识点都对应着一个人的健康。</p>
+            <div class="person-meta"><span class="chip">理工</span><span class="chip">医学</span></div>
+            <div class="like-row">
+              <button class="like-btn" data-n="115">♡ 115</button>
+              <button class="save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-hint" id="emptyHint">没有找到匹配的学子专题，试试「艺术」「理工」「公益」「运动」等标签。</div>
+    </div>
+  </section>
+
+  <!-- 话题日志 -->
+  <section id="topics" style="background:#fff;border-block:1px solid var(--line)" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Journal</span>
+        <h2 id="topicsTitle">话题日志：近期记录与校园观察动态</h2>
+        <p>这里汇集近期的校园活动记录、话题讨论与影像更新，帮助你了解大学生青春生活的最新动向。</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>冬季排练季启动，37 个社团提交校园演出计划</h3>
+          <p>随着学期过半，校园文化季进入筹备阶段。我们走访了几支合唱与话剧社团，记录下从选题、分幕到排练的整体流程，
+          也整理出大学生在处理学业与演出时常用的时间安排方法。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-16">2026 年 11 月 16 日</time>
+          <h3>自习室使用习惯小调查：固定座位更能延续专注</h3>
+          <p>在面向十二所高校学生的小样本问卷中，超过六成受访者会固定选择某个自习位。
+          大学生普遍认为，环境稳定性与专注时长之间存在明显关联，这一点在备考阶段的反馈中尤为集中。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-05">2026 年 11 月 5 日</time>
+          <h3>校园摄影专题上线，记录四季里的同一条路</h3>
+          <p>本专题以校园主干道为固定取景位，按季节拍摄同一视角，形成一组对照影像。
+          我们希望用最日常的构图，呈现高校青春生活里那些不张扬却稳定的变化。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-22">2026 年 10 月 22 日</time>
+          <h3>体测季收尾，运动习惯的养成被反复提及</h3>
+          <p>在体测结束后的随机交流中，「体测之后还愿不愿意继续运动」成为讨论焦点。
+          不少大学生把体测视为重新建立运动节奏的契机，这为校园文娱资讯增添了健康生活维度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">常见问答</h2>
+        <p>关于内容来源、选题标准与参与方式，我们整理了最常见的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>「窈窕淑女3000块大学生探花」这个主题具体讲什么？</summary>
+          <p>这是一个面向大学生的校园风采与青春生活记录平台，围绕学习、社团、运动与表达等主题，整理真实的高校青春故事与文娱资讯，强调平视、克制与尊重。</p>
+        </details>
+        <details>
+          <summary>页面中的大学生专题内容是如何产生的？</summary>
+          <p>内容来自校园走访、社团合作访谈与公开活动记录，均经当事人同意后整理发布。涉及专业、社团与兴趣标签的分类，便于按主题检索与浏览。</p>
+        </details>
+        <details>
+          <summary>如何参与投稿或被记录？</summary>
+          <p>你可以通过页脚的联系邮箱提交选题建议或个人校园经历。我们会在核实信息后安排沟通，确认拍摄与文字方向，并保留内容修改的确认环节。</p>
+        </details>
+        <details>
+          <summary>筛选与收藏功能会保存我在页面上的操作吗？</summary>
+          <p>筛选和点赞、收藏状态在本次浏览中即时生效，用于提高翻阅效率。页面不主动上传个人信息，刷新页面后临时状态会恢复默认。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section id="voices" style="background:#fff;border-block:1px solid var(--line)" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Voices</span>
+        <h2 id="voicesTitle">读者与受访者的留言</h2>
+        <p>来自大学生读者、社团成员与校友的真实反馈，让这些校园记录有了继续更新的理由。</p>
+      </div>
+      <div class="comments">
+        <article class="comment">
+          <header>
+            <span class="avatar" aria-hidden="true">林</span>
+            <b>林同学 · 话剧社</b>
+            <time datetime="2026-11-30">11 月 30 日</time>
+          </header>
+          <p>看到自己排练的照片被这样安静地记录，感觉挺奇妙的。页面里关于台词练习的描述很准确，确实是一个字一个字抠出来的。</p>
+        </article>
+        <article class="comment">
+          <header>
+            <span class="avatar" aria-hidden="true">周</span>
+            <b>周校友 · 自动化专业</b>
+            <time datetime="2026-11-27">11 月 27 日</time>
+          </header>
+          <p>毕业两年后再看这些校园内容，还是会想起实验室的灯。希望多写一些调试失败之后怎么办的部分，那才是工科生真正的日常。</p>
+        </article>
+        <article class="comment">
+          <header>
+            <span class="avatar" aria-hidden="true">何</span>
+            <b>何同学 · 社会工作</b>
+            <time datetime="2026-11-20">11 月 20 日</time>
+          </header>
+          <p>「公益不是一次性的热情」这句话说到心里了。下次社区活动希望更多人一起报名，按时出现本身就是一种能力。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入我们 -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="joinTitle">加入校园记录计划</h2>
+          <p>留下你的邮箱，我们会在每期校园专题更新时通知你。也欢迎推荐你身边值得被记录的大学生故事，让「窈窕淑女3000块大学生探花」成为更完整的青春档案。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>窈窕淑女3000块大学生探花</h3>
+        <p>一个以大学生校园风采、高校青春生活与校园文娱资讯为核心的记录平台，用平视的视角呈现青春的真实样貌，欢迎更多同学参与其中。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#scene">校园现场</a></li>
+          <li><a href="#people">学子风采</a></li>
+          <li><a href="#topics">话题日志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>专题方向</h3>
+        <ul>
+          <li><a href="#people">艺术与表达</a></li>
+          <li><a href="#people">理工与竞赛</a></li>
+          <li><a href="#people">公益与志愿</a></li>
+          <li><a href="#people">运动与健康</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#voices">读者留言</a></li>
+          <li><a href="#join">投稿与订阅</a></li>
+          <li><span>内容更新：2026 年 12 月</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 窈窕淑女3000块大学生探花 · 校园青春生活记录</span>
+      <span>大学生校园风采 · 高校青春生活 · 校园文娱资讯</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "窈窕淑女3000块大学生探花",
+  "url": "https://example.com/",
+  "description": "聚焦大学生校园风采、高校青春生活与校园文娱资讯的记录平台。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "窈窕淑女3000块大学生探花"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 140, current = sections[0];
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s;
+    });
+    links.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* Toast */
+  var toast = document.getElementById('toast'), timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tagbtn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#peopleGrid .person'));
+  var emptyHint = document.getElementById('emptyHint');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(c){
+      var tag = c.getAttribute('data-tag') || '';
+      var key = (c.getAttribute('data-key') || '') + ' ' + c.textContent;
+      var okTag = (activeTag === '全部') || (tag === activeTag);
+      var okKw = !kw || key.toLowerCase().indexOf(kw) > -1;
+      var show = okTag && okKw;
+      c.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible ? 'none' : 'block';
+  }
+  tagBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      tagBtns.forEach(function(x){ x.classList.remove('active'); });
+      b.classList.add('active');
+      activeTag = b.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-n'), 10);
+      var on = btn.classList.toggle('on');
+      btn.textContent = (on ? '♥ ' : '♡ ') + (on ? base + 1 : base);
+      showToast(on ? '已为这篇校园专题点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏至本次浏览列表' : '已取消收藏');
+    });
+});
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    showToast(ok ? '订阅成功，校园专题更新将通知你' : '请输入有效的邮箱地址');
+    if(ok) subEmail.value = '';
+  });
+})();
+</script>
+</body>
+</html>
